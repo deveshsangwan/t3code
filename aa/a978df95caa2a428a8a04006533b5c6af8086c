@@ -1,0 +1,24 @@
+packages/source-control-bitbucket/src/server/BitbucketApi.ts
+  s_3d8a2424084b7b::t_9ddc8e7bdc1400 427,1258,1267-1268
+packages/source-control-bitbucket/src/server/BitbucketApi.test.ts
+  s_3d8a2424084b7b::t_f594afa6bf5b4d 24,620,622,630-631,633,639-649
+  s_3d8a2424084b7b::t_a7c573eac46b01 650
+packages/source-control-bitbucket/src/server/BitbucketSourceControlProvider.ts
+  s_3d8a2424084b7b::t_9ddc8e7bdc1400 115
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "aaa978df95caa2a428a8a04006533b5c6af8086c",
+  "prompts": {},
+  "sessions": {
+    "s_3d8a2424084b7b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2cb3f-4241-7981-b619-d5fc196dde26",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Devesh Sangwan <deveshsangwan@PAISAMAC156.local>"
+    }
+  }
+}
